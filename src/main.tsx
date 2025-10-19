@@ -11,7 +11,7 @@ import { ThemeProvider } from '@/context/theme-provider'
 import '@/index.css'
 import 'nprogress/nprogress.css'
 
-const queryClient = new QueryClient(queryClientConfig)
+export const queryClient = new QueryClient(queryClientConfig)
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

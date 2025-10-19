@@ -29,8 +29,8 @@ Ensure you have the following installed:
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/your-username/react-vite-boilerplate.git
-   cd react-vite-boilerplate
+   git clone https://github.com/your-username/td-consulting-test.git
+   cd td-consulting-test
    ```
 
 2. Install dependencies:

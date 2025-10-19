@@ -121,9 +121,17 @@
 
 html {
   scroll-behavior: smooth;
-  overflow-y: scroll;
 }
 
 body {
   overflow-x: hidden;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
 }
